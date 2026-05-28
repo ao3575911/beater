@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beater"
+version = "1.0.0"
+description = "Terminal-native hip hop / rap production toolkit"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.0",
+    "rich>=13.0",
+    "textual>=0.40",
+    "pygame>=2.5",
+    "pydub>=0.25",
+    "sounddevice>=0.4",
+    "soundfile>=0.12",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+pitch = ["librosa>=0.10"]
+all = ["librosa>=0.10", "pyphen>=0.14"]
+dev = ["pytest>=7.0", "pytest-asyncio>=0.21"]
+
+[project.scripts]
+beater = "beater.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["beater*"]
+
+[tool.setuptools.package-data]
+beater = ["data/**/*", "data/beats/**/*", "data/adlibs/**/*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

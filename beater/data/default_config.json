@@ -1,0 +1,10 @@
+{
+  "default_bpm": 90,
+  "default_key": "Am",
+  "default_time_sig": "4/4",
+  "theme": "dark",
+  "audio_device": null,
+  "autosave_interval": 30,
+  "count_in_bars": 1,
+  "syllables_per_bar": 16
+}

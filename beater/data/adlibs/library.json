@@ -1,0 +1,52 @@
+[
+  {
+    "id": "yeah",
+    "name": "Yeah",
+    "path": "adlibs/yeah.wav",
+    "tags": [
+      "hype",
+      "classic"
+    ],
+    "duration": 0.4
+  },
+  {
+    "id": "uh",
+    "name": "Uh",
+    "path": "adlibs/uh.wav",
+    "tags": [
+      "flow",
+      "filler"
+    ],
+    "duration": 0.25
+  },
+  {
+    "id": "skrrt",
+    "name": "Skrrt",
+    "path": "adlibs/skrrt.wav",
+    "tags": [
+      "trap",
+      "hype"
+    ],
+    "duration": 0.6
+  },
+  {
+    "id": "lets_go",
+    "name": "Let's Go",
+    "path": "adlibs/lets_go.wav",
+    "tags": [
+      "hype",
+      "energy"
+    ],
+    "duration": 0.5
+  },
+  {
+    "id": "bow",
+    "name": "Bow",
+    "path": "adlibs/bow.wav",
+    "tags": [
+      "drill",
+      "bass"
+    ],
+    "duration": 0.5
+  }
+]

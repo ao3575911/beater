@@ -1,0 +1,63 @@
+[
+  {
+    "id": "trap_01",
+    "name": "Night Crawler",
+    "path": "beats/trap/night_crawler.wav",
+    "category": "trap",
+    "tags": [
+      "dark",
+      "140bpm",
+      "808",
+      "hype"
+    ],
+    "bpm": 140,
+    "key": "Cm",
+    "duration": 3.43,
+    "favorite": false
+  },
+  {
+    "id": "boom_bap_01",
+    "name": "Head Nod",
+    "path": "beats/boom_bap/head_nod.wav",
+    "category": "boom_bap",
+    "tags": [
+      "classic",
+      "90bpm",
+      "dusty"
+    ],
+    "bpm": 90,
+    "key": "Am",
+    "duration": 5.33,
+    "favorite": false
+  },
+  {
+    "id": "drill_01",
+    "name": "Ice Cap",
+    "path": "beats/drill/ice_cap.wav",
+    "category": "drill",
+    "tags": [
+      "cold",
+      "145bpm",
+      "gritty"
+    ],
+    "bpm": 145,
+    "key": "Gm",
+    "duration": 3.31,
+    "favorite": false
+  },
+  {
+    "id": "lofi_01",
+    "name": "Chill Vibes",
+    "path": "beats/lofi/chill_vibes.wav",
+    "category": "lofi",
+    "tags": [
+      "smooth",
+      "80bpm",
+      "vinyl"
+    ],
+    "bpm": 80,
+    "key": "Dm",
+    "duration": 6.0,
+    "favorite": false
+  }
+]
