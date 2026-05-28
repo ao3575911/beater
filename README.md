@@ -6,7 +6,11 @@ Terminal-native hip hop / rap production toolkit. Launch in under 2 seconds, sta
 $ beater
 ```
 
-![Beater dashboard — Textual TUI with beat library, notepad, metronome, and session management]
+![Beat library — Rich table view with BPM, key, category, and tags](assets/screenshot.png)
+
+![Lyric notepad — full-screen editor with live syllable counter, bar estimator, and rhyme detection](assets/notepad.png)
+
+![Metronome — threaded click engine with beat-grid display](assets/metronome.png)
 
 ## Install
 
